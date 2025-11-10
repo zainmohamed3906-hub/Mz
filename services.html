@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Envaro — Services</title>
+  <link rel="stylesheet" href="css/header&footer.css">
+  <link rel="stylesheet" href="css/services.css">
+</head>
+<body>
+
+<!-- Header ثابت زي الـ index.html -->
+<header class="enviro-header">
+  <div class="enviro-header-inner">
+    <a href="index.html" class="enviro-logo">🌱 Envaro AI</a>
+    <nav class="enviro-nav">
+      <a href="index.html" class="enviro-link">Home</a>
+      <a href="about.html" class="enviro-link">About</a>
+      <a href="services.html" class="enviro-link active ">Services</a>
+      <a href="signup.html" class="enviro-btn">Sign Up</a>
+    </nav>
+    <button class="enviro-menu-btn">☰</button>
+  </div>
+</header>
+
+<!-- Services Section -->
+<section id="services-container" class="services-list">
+  <!-- Placeholder للكروت -->
+  <div class="service-card">
+    <h2>💧 Smart Water Management</h2>
+    <img src="img/Water.png" alt="">
+    <p>Save up to 40% of water with intelligent irrigation systems.</p>
+  <a href="water.html">  <button class="learn-btn">Learn More</button></a>
+  </div>
+  <div class="service-card">
+    <h2>🌿 Fertilizer Optimizer</h2>
+    <img src="img/agricultural-robots-work-smart-farms.jpg" alt="">
+    <p>Get accurate recommendations to improve soil health.</p>
+   <a href="fhf.html"> <button class="learn-btn">Learn More</button></a>
+  </div>
+  <div class="service-card">
+    <h2>🌤️ Crop Health Monitoring</h2>
+    <img src="img/crops.png" alt="">
+    <p>Monitor crop health and detect diseases early.</p>
+   <a href="crops.html"> <button class="learn-btn">Learn More</button></a>
+  </div>
+</section>
+
+
+<!-- Modal -->
+<div id="modal-overlay" class="modal-overlay">
+  <div class="modal-content">
+    <span class="close-btn">&times;</span>
+    <h2 id="modal-title"></h2>
+    <p id="modal-text"></p>
+  </div>
+</div>
+
+<footer class="enviro-footer">
+  <div class="enviro-footer-inner">
+    <!-- About Section -->
+    <div class="footer-section footer-about">
+      <img src="img/logo.png" alt="Envaro Logo" class="footer-logo">
+    </div>
+
+    <!-- Quick Links -->
+    <div class="footer-section footer-links">
+      <h3>🔗 Quick Links</h3>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="services.html">Services</a>
+      <a href="signup.html">Sign Up</a>
+    </div>
+
+    <!-- Contact Section -->
+    <div class="footer-section footer-contact">
+      <h3>📞 Contact Us</h3>
+      <p>Email: support@envaro.ai</p>
+      <p>Phone: +20 123 456 7890</p>
+      <div class="social-icons">
+        <a href="#"><img src="img/face.png" alt="Facebook" width="28"></a>
+        <a href="#"><img src="img/Whats.png" alt="Whatsapp" width="28"></a>
+        <a href="#"><img src="img/insta.png" alt="Instagram" width="28"></a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Envaro — All Rights Reserved</p>
+  </div>
+</footer>
+
+
+<script src="js/common.js"></script>
+<script>
+  // Service card animation
+  window.addEventListener('load', () => {
+    const cards = document.querySelectorAll('.service-card');
+    cards.forEach((card, i) => {
+      setTimeout(() => {
+        card.classList.add('visible');
+      }, i * 150);
+    });
+  });
+</script>
+
+</body>
+</html>

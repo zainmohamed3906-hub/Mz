@@ -1,0 +1,164 @@
+/* ===========================
+   Hero Section
+=========================== */
+.enviro-hero {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 190px 90px 190px; /* space for fixed header */
+  background: url('../img/Smart Farm.jpg') no-repeat center center/cover;
+  color: #fff;
+  gap: 50px;
+  flex-wrap: wrap;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.5);
+}
+
+.enviro-hero-text {
+  max-width: 600px;
+}
+
+.enviro-hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  font-weight: bold;
+}
+
+.enviro-hero-text p {
+  font-size: 1.5rem;
+  margin-bottom: 25px;
+}
+
+.enviro-hero .enviro-btn {
+  padding: 12px 25px;
+  font-size: 1.1rem;
+  border-radius: 10px;
+}
+
+/* ===========================
+   Features Section
+=========================== */
+.enviro-features {
+  display: flex;
+  justify-content: center;
+  gap: 90px;
+  padding: 100px 50px;
+  flex-wrap: wrap;
+  background-color: #f0fdf7;
+}
+
+.enviro-feature-card {
+  background-color: #fff;
+  padding: 40px 40px;
+  max-width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+
+.enviro-feature-card1 {
+  background-color: #fff;
+  padding: 40px 40px;
+  max-width: 300px;
+  border-radius: 15px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.4s, box-shadow 0.4s;
+}
+
+.enviro-feature-card img {
+  width: 100%;
+  height: 200px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  transition: transform 0.4s;
+}
+
+.enviro-feature-card1 img {
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 30px;
+  transition: transform 0.4s;
+}
+
+.enviro-feature-card h2 {
+  color: #2a7f62;
+  margin-bottom: 25px;
+}
+
+.enviro-feature-card1 h2 {
+  color: #2a7f62;
+  margin-bottom: 15px;
+}
+
+.enviro-feature-card p {
+  color: #555;
+  font-size: 1rem;
+}
+
+.enviro-feature-card1 p {
+  color: #555;
+  font-size: 1rem;
+}
+
+.enviro-feature-card:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.enviro-feature-card:hover img {
+  transform: scale(1.05);
+}
+
+.enviro-feature-card1:hover {
+  transform: translateY(-10px) scale(1.05);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.15);
+}
+
+.enviro-feature-card1:hover img {
+  transform: scale(1.05);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+@media (max-width: 1200px) {
+  .enviro-hero {
+    padding: 160px 40px 80px;
+    gap: 30px;
+  }
+
+  .enviro-features {
+    gap: 30px;
+    padding: 80px 30px;
+  }
+}
+
+@media (max-width: 768px) {
+  .enviro-hero {
+    flex-direction: column;
+    text-align: center;
+    padding: 180px 20px 60px;
+  }
+
+  .enviro-features {
+    flex-direction: column;
+    padding: 60px 20px;
+    gap: 40px;
+  }
+}
+
+@media (max-width: 480px) {
+  .enviro-hero-text h1 {
+    font-size: 2.2rem;
+  }
+
+  .enviro-hero-text p {
+    font-size: 1rem;
+  }
+
+  .enviro-feature-card {
+    padding: 25px 15px;
+  }
+}
